@@ -1,13 +1,16 @@
 import axios from "axios";
 import RouteNames from "../routing/RouteNames";
 
+const baseURL = import.meta.env.VITE_API_BASE_URL;
+const token = import.meta.env.VITE_API_TOKEN;
+
 const axiosClient = axios.create({
-  baseURL: RouteNames.baseURL,
+  baseURL: baseURL,
 });
 
 axiosClient.interceptors.request.use((config) => {
   config.headers.Authorization =
-    "Bearer lBIMDdOhNgHGh6TaP3aBv568eaQUfur05YLd4ebU";
+    `Bearer ${token}`;
   return config;
 });
 
