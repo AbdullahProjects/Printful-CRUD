@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #f2c12c;
+    --color-menuActiveColor: #deb333;
+}
